@@ -56,7 +56,7 @@ export const SequenceInput: React.FC<SequenceInputProps> = ({
   };
 
   return (
-    <section id="section-input" className="scroll-mt-20 pt-10 pb-32 space-y-8">
+    <section id="section-input" className="scroll-mt-20 pt-14 pb-44 space-y-24">
       {/* Hero Header */}
       <div className="space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-4">
@@ -91,6 +91,8 @@ export const SequenceInput: React.FC<SequenceInputProps> = ({
         <div className="h-px w-full bg-gradient-to-r from-[#20BFFF]/60 via-[#39FF88]/40 to-transparent" />
       </div>
 
+      {/* Sample Presets + Inputs Wrapper */}
+      <div className="space-y-8 pt-8">
       {/* Sample Presets */}
       <div className="panel-black p-4 flex flex-col lg:flex-row lg:items-center justify-between gap-3 border-l-4 border-l-[#20BFFF]">
         <div className="flex items-center gap-2 text-xs font-mono-tech text-slate-300">
@@ -405,6 +407,7 @@ export const SequenceInput: React.FC<SequenceInputProps> = ({
           )}
         </div>
       </form>
+      </div>
     </section>
   );
 };

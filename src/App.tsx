@@ -122,7 +122,7 @@ export function App() {
             <AnalysisSections analysis={analysis} />
 
             {/* SECTION 4: FULL SCIENTIFIC REPORT MODAL TRIGGER */}
-            <section className="pt-36 mt-36 border-t border-white/15 flex flex-col items-center text-center space-y-4">
+            <section className="pt-48 mt-48 pb-16 border-t border-white/15 flex flex-col items-center text-center space-y-4">
               <div className="font-mono-tech text-xs text-slate-400 uppercase tracking-widest">
                 COMPLETE COMPUTATIONAL DOSSIER // {analysis.id}
               </div>

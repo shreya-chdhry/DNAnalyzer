@@ -62,11 +62,11 @@ export const AnalysisSections: React.FC<AnalysisSectionsProps> = ({ analysis }) 
   };
 
   return (
-    <div className="space-y-44 pt-12">
+    <div className="space-y-64 pt-20">
       {/* =====================================================================
           01. LCS SIMILARITY ANALYSIS
          ===================================================================== */}
-      <section id="section-lcs" className="scroll-mt-20 pt-28 border-t border-white/15 space-y-6">
+      <section id="section-lcs" className="scroll-mt-20 pt-36 border-t border-white/15 space-y-8">
         <div className="space-y-1">
           <div className="font-mono-tech text-xs font-bold text-[#39FF88] uppercase tracking-widest">
             01 // LONGEST COMMON SUBSEQUENCE
@@ -178,7 +178,7 @@ export const AnalysisSections: React.FC<AnalysisSectionsProps> = ({ analysis }) 
       {/* =====================================================================
           02. GLOBAL SEQUENCE ALIGNMENT (NEEDLEMAN-WUNSCH)
          ===================================================================== */}
-      <section id="section-alignment" className="scroll-mt-20 pt-28 border-t border-white/15 space-y-6">
+      <section id="section-alignment" className="scroll-mt-20 pt-36 border-t border-white/15 space-y-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div className="space-y-1">
             <div className="font-mono-tech text-xs font-bold text-[#20BFFF] uppercase tracking-widest">
@@ -366,7 +366,7 @@ export const AnalysisSections: React.FC<AnalysisSectionsProps> = ({ analysis }) 
       {/* =====================================================================
           03. MUTATION / DIFFERENCE DETECTION
          ===================================================================== */}
-      <section id="section-mutations" className="scroll-mt-20 pt-28 border-t border-white/15 space-y-6">
+      <section id="section-mutations" className="scroll-mt-20 pt-36 border-t border-white/15 space-y-8">
         <div className="space-y-1">
           <div className="font-mono-tech text-xs font-bold text-[#FF2D95] uppercase tracking-widest">
             03 // POSITIONAL DIFFERENCE MAPPING
@@ -503,7 +503,7 @@ export const AnalysisSections: React.FC<AnalysisSectionsProps> = ({ analysis }) 
       {/* =====================================================================
           04. CONSERVED REGION ANALYSIS (LONGEST COMMON SUBSTRING)
          ===================================================================== */}
-      <section id="section-conserved" className="scroll-mt-20 pt-28 border-t border-white/15 space-y-6">
+      <section id="section-conserved" className="scroll-mt-20 pt-36 border-t border-white/15 space-y-8">
         <div className="space-y-1">
           <div className="font-mono-tech text-xs font-bold text-[#A970FF] uppercase tracking-widest">
             04 // LONGEST COMMON SUBSTRING (DP)
