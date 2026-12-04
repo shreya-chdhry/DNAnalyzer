@@ -253,9 +253,9 @@ export const DPVisualizer: React.FC<DPVisualizerProps> = ({
       </div>
 
       {/* Main 2-Column Teaching Layout: Large DP Matrix Left + Progressive Explanation Right */}
-      <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+      <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-stretch">
         {/* LEFT: Large Scrollable LCS DP Matrix */}
-        <div className="xl:col-span-7 panel-black p-4 space-y-3">
+        <div className="xl:col-span-7 panel-black p-4 flex flex-col gap-3 h-full">
           <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono-tech border-b border-white/10 pb-2.5">
             <span className="text-slate-300 font-bold">
               LCS DP TABLE ({labelA} × {labelB})
@@ -280,7 +280,7 @@ export const DPVisualizer: React.FC<DPVisualizerProps> = ({
             tabIndex={0}
             role="region"
             aria-label="LCS Dynamic Programming Matrix"
-            className="overflow-auto max-h-[540px] bg-[#030405] border border-white/10 p-2"
+            className="flex-1 overflow-auto max-h-[580px] bg-[#030405] border border-white/10 p-2"
           >
             <table className="border-collapse font-mono-code text-xs select-none">
               <thead>
@@ -370,7 +370,7 @@ export const DPVisualizer: React.FC<DPVisualizerProps> = ({
         </div>
 
         {/* RIGHT: Live Progressive Calculation Explanation */}
-        <div className="xl:col-span-5 panel-elevated p-5 space-y-4">
+        <div className="xl:col-span-5 panel-elevated p-5 space-y-4 h-full flex flex-col">
           <div className="flex items-center justify-between border-b border-white/10 pb-3">
             <div className="flex items-center gap-2">
               <Cpu className="w-4 h-4 text-[#39FF88]" aria-hidden="true" />
