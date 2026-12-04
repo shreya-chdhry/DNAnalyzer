@@ -2,20 +2,18 @@
 
 :root {
   color-scheme: dark;
-  --bg-void: #050607;
-  --bg-panel: #090B10;
-  --bg-surface: #0D1117;
-  --border-subtle: rgba(148, 163, 184, 0.14);
-  --border-active: rgba(49, 184, 255, 0.45);
+  --bg-pure: #030405;
+  --bg-deep: #050609;
+  --bg-panel: #07090D;
   --neon-green: #39FF88;
-  --neon-pink: #FF3D9A;
-  --electric-blue: #31B8FF;
-  --neon-red: #FF4D5A;
-  --neon-purple: #A970FF;
-  --scrollbar-thumb: #243044;
-  --scrollbar-track: #090B10;
+  --hot-pink: #FF2D95;
+  --electric-blue: #20BFFF;
+  --neon-red: #FF4057;
+  --violet: #A970FF;
+  --scrollbar-thumb: #1B2433;
+  --scrollbar-track: #030405;
   scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
-  accent-color: #31B8FF;
+  accent-color: #20BFFF;
 }
 
 @supports not (scrollbar-color: auto) {
@@ -32,56 +30,112 @@
   }
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  background-color: var(--bg-void);
-  color: #E6EDF3;
+  background-color: var(--bg-pure);
+  color: #F0F6FC;
   margin: 0;
 }
 
 .font-display {
-  font-family: 'Orbitron', 'Space Mono', monospace;
-  letter-spacing: 0.04em;
+  font-family: 'Orbitron', 'Share Tech Mono', monospace;
+  letter-spacing: 0.05em;
 }
 
 .font-mono-tech {
+  font-family: 'Share Tech Mono', 'Space Mono', ui-monospace, monospace;
+}
+
+.font-mono-code {
   font-family: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
-/* Futuristic laboratory background grid + subtle ambient radial glow */
-.lab-grid-bg {
-  background-color: #050607;
+/* Pure deep-black laboratory background with fine grid, diagonal molecular lines, and ambient neon glow */
+.lab-canvas-bg {
+  background-color: #030405;
   background-image:
-    radial-gradient(circle at 18% 12%, rgba(49, 184, 255, 0.07) 0%, transparent 42%),
-    radial-gradient(circle at 82% 88%, rgba(57, 255, 136, 0.05) 0%, transparent 45%),
-    linear-gradient(to right, rgba(49, 184, 255, 0.035) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(49, 184, 255, 0.035) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+    radial-gradient(ellipse 55% 35% at 15% 6%, rgba(32, 191, 255, 0.11) 0%, transparent 65%),
+    radial-gradient(ellipse 45% 30% at 85% 18%, rgba(57, 255, 136, 0.08) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 35% at 50% 62%, rgba(255, 45, 149, 0.06) 0%, transparent 65%),
+    repeating-linear-gradient(
+      135deg,
+      rgba(32, 191, 255, 0.018) 0px,
+      rgba(32, 191, 255, 0.018) 1px,
+      transparent 1px,
+      transparent 28px
+    ),
+    linear-gradient(to right, rgba(32, 191, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(32, 191, 255, 0.04) 1px, transparent 1px);
+  background-size:
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    40px 40px,
+    36px 36px,
+    36px 36px;
 }
 
-/* Crisp angular scientific panel */
-.sci-panel {
-  background-color: #090B10;
-  border: 1px solid rgba(148, 163, 184, 0.16);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03);
+/* Deep black angular panels */
+.panel-black {
+  background-color: #050609;
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
 }
 
-.sci-panel-elevated {
-  background-color: #0D1117;
-  border: 1px solid rgba(49, 184, 255, 0.22);
-  box-shadow: 0 0 24px rgba(49, 184, 255, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+.panel-elevated {
+  background-color: #07090D;
+  border: 1px solid rgba(32, 191, 255, 0.28);
+  box-shadow:
+    0 0 28px rgba(32, 191, 255, 0.07),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
 }
 
-.neon-glow-green {
-  box-shadow: 0 0 14px rgba(57, 255, 136, 0.16);
+.glow-green {
+  box-shadow: 0 0 18px rgba(57, 255, 136, 0.35);
 }
 
-.neon-glow-blue {
-  box-shadow: 0 0 14px rgba(49, 184, 255, 0.18);
+.glow-pink {
+  box-shadow: 0 0 18px rgba(255, 45, 149, 0.35);
 }
 
-.neon-glow-pink {
-  box-shadow: 0 0 14px rgba(255, 61, 154, 0.16);
+.glow-blue {
+  box-shadow: 0 0 18px rgba(32, 191, 255, 0.35);
+}
+
+.glow-violet {
+  box-shadow: 0 0 18px rgba(169, 112, 255, 0.32);
+}
+
+.text-glow-green {
+  text-shadow: 0 0 16px rgba(57, 255, 136, 0.45);
+}
+
+.text-glow-blue {
+  text-shadow: 0 0 16px rgba(32, 191, 255, 0.45);
+}
+
+.text-glow-pink {
+  text-shadow: 0 0 16px rgba(255, 45, 149, 0.45);
+}
+
+/* Progressive step reveal animation */
+@keyframes stepReveal {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-step-reveal {
+  animation: stepReveal 180ms ease-out forwards;
 }
 
 /* Accessible visually-hidden utility */
