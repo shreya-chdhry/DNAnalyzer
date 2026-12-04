@@ -123,10 +123,10 @@ export const SequenceInput: React.FC<SequenceInputProps> = ({
       <form onSubmit={handleSubmit} noValidate className="space-y-6">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           {/* SEQUENCE A */}
-          <div className="panel-elevated p-5 space-y-3 border-t-2 border-t-[#20BFFF]">
-            <div className="flex items-center justify-between gap-3">
-              <div className="flex items-center gap-2.5">
-                <span className="w-2.5 h-2.5 bg-[#20BFFF] glow-blue" />
+          <div className="panel-elevated p-5 space-y-3 border-t-2 border-t-[#20BFFF] min-w-0">
+            <div className="flex flex-wrap items-center justify-between gap-2.5">
+              <div className="flex flex-wrap items-center gap-2 min-w-0">
+                <span className="w-2.5 h-2.5 bg-[#20BFFF] glow-blue shrink-0" />
                 <label
                   htmlFor="seq-a-input"
                   className="font-sans text-sm font-bold tracking-wider text-white"
@@ -137,14 +137,14 @@ export const SequenceInput: React.FC<SequenceInputProps> = ({
                   [Reference]
                 </span>
               </div>
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2 min-w-0 max-w-full">
                 <input
                   type="text"
                   aria-label="Sequence A Identifier"
                   value={labelA}
                   onChange={(e) => onChangeLabelA(e.target.value)}
                   maxLength={24}
-                  className="w-28 px-2.5 py-1 text-xs font-sans bg-[#030405] border border-white/15 text-slate-200 focus:outline-none focus:border-[#20BFFF]"
+                  className="w-28 min-w-0 max-w-full flex-1 sm:flex-none px-2.5 py-1 text-xs font-sans bg-[#030405] border border-white/15 text-slate-200 focus:outline-none focus:border-[#20BFFF]"
                   placeholder="SEQ-A"
                 />
                 <button
@@ -153,7 +153,7 @@ export const SequenceInput: React.FC<SequenceInputProps> = ({
                     setTouchedA(true);
                     onChangeSeqA('');
                   }}
-                  className="px-2.5 py-1 text-xs font-sans font-medium text-slate-300 hover:text-[#FF4057] border border-white/15 bg-[#030405] hover:border-[#FF4057]/60 transition-colors flex items-center gap-1 cursor-pointer"
+                  className="shrink-0 px-2.5 py-1 text-xs font-sans font-medium text-slate-300 hover:text-[#FF4057] border border-white/15 bg-[#030405] hover:border-[#FF4057]/60 transition-colors flex items-center gap-1 cursor-pointer"
                   aria-label="Clear Sequence A"
                 >
                   <Trash2 className="w-3.5 h-3.5" aria-hidden="true" />
@@ -183,7 +183,7 @@ export const SequenceInput: React.FC<SequenceInputProps> = ({
               ].join(' ')}
             />
 
-            <div className="flex items-center justify-between text-xs font-sans">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-sans">
               <span className="text-slate-400">
                 NUCLEOTIDES:{' '}
                 <span
@@ -222,10 +222,10 @@ export const SequenceInput: React.FC<SequenceInputProps> = ({
           </div>
 
           {/* SEQUENCE B */}
-          <div className="panel-elevated p-5 space-y-3 border-t-2 border-t-[#FF2D95]">
-            <div className="flex items-center justify-between gap-3">
-              <div className="flex items-center gap-2.5">
-                <span className="w-2.5 h-2.5 bg-[#FF2D95] glow-pink" />
+          <div className="panel-elevated p-5 space-y-3 border-t-2 border-t-[#FF2D95] min-w-0">
+            <div className="flex flex-wrap items-center justify-between gap-2.5">
+              <div className="flex flex-wrap items-center gap-2 min-w-0">
+                <span className="w-2.5 h-2.5 bg-[#FF2D95] glow-pink shrink-0" />
                 <label
                   htmlFor="seq-b-input"
                   className="font-sans text-sm font-bold tracking-wider text-white"
@@ -236,14 +236,14 @@ export const SequenceInput: React.FC<SequenceInputProps> = ({
                   [Compared]
                 </span>
               </div>
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2 min-w-0 max-w-full">
                 <input
                   type="text"
                   aria-label="Sequence B Identifier"
                   value={labelB}
                   onChange={(e) => onChangeLabelB(e.target.value)}
                   maxLength={24}
-                  className="w-28 px-2.5 py-1 text-xs font-sans bg-[#030405] border border-white/15 text-slate-200 focus:outline-none focus:border-[#FF2D95]"
+                  className="w-28 min-w-0 max-w-full flex-1 sm:flex-none px-2.5 py-1 text-xs font-sans bg-[#030405] border border-white/15 text-slate-200 focus:outline-none focus:border-[#FF2D95]"
                   placeholder="SEQ-B"
                 />
                 <button
@@ -252,7 +252,7 @@ export const SequenceInput: React.FC<SequenceInputProps> = ({
                     setTouchedB(true);
                     onChangeSeqB('');
                   }}
-                  className="px-2.5 py-1 text-xs font-sans font-medium text-slate-300 hover:text-[#FF4057] border border-white/15 bg-[#030405] hover:border-[#FF4057]/60 transition-colors flex items-center gap-1 cursor-pointer"
+                  className="shrink-0 px-2.5 py-1 text-xs font-sans font-medium text-slate-300 hover:text-[#FF4057] border border-white/15 bg-[#030405] hover:border-[#FF4057]/60 transition-colors flex items-center gap-1 cursor-pointer"
                   aria-label="Clear Sequence B"
                 >
                   <Trash2 className="w-3.5 h-3.5" aria-hidden="true" />
@@ -282,7 +282,7 @@ export const SequenceInput: React.FC<SequenceInputProps> = ({
               ].join(' ')}
             />
 
-            <div className="flex items-center justify-between text-xs font-sans">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-sans">
               <span className="text-slate-400">
                 NUCLEOTIDES:{' '}
                 <span
@@ -327,9 +327,9 @@ export const SequenceInput: React.FC<SequenceInputProps> = ({
             <button
               type="button"
               onClick={() => setShowAdvanced((prev) => !prev)}
-              className="flex items-center gap-2 text-xs font-mono-tech text-slate-300 hover:text-[#20BFFF] transition-colors cursor-pointer"
+              className="flex flex-wrap items-center gap-2 text-left text-xs font-mono-tech text-slate-300 hover:text-[#20BFFF] transition-colors cursor-pointer min-w-0 max-w-full"
             >
-              <Settings2 className="w-4 h-4 text-[#20BFFF]" aria-hidden="true" />
+              <Settings2 className="w-4 h-4 text-[#20BFFF] shrink-0" aria-hidden="true" />
               <span className="font-bold">
                 {showAdvanced ? 'HIDE' : 'NEEDLEMAN–WUNSCH'} SCORING PARAMETERS
               </span>
@@ -343,7 +343,7 @@ export const SequenceInput: React.FC<SequenceInputProps> = ({
               type="submit"
               disabled={!canAnalyze}
               className={[
-                'px-8 py-3.5 font-sans text-sm font-bold tracking-widest uppercase flex items-center justify-center gap-2.5 transition-all border-2',
+                'w-full sm:w-auto shrink-0 px-8 py-3.5 font-sans text-sm font-bold tracking-widest uppercase flex items-center justify-center gap-2.5 transition-all border-2',
                 canAnalyze
                   ? 'bg-[#39FF88]/18 border-[#39FF88] text-[#39FF88] hover:bg-[#39FF88]/28 glow-green cursor-pointer'
                   : 'bg-[#07090D] border-white/10 text-slate-600 cursor-not-allowed',
