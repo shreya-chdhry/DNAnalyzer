@@ -1,15 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <defs>
-    <radialGradient id="bg-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0C1726" />
-      <stop offset="100%" stop-color="#030405" />
-    </radialGradient>
-    <linearGradient id="ring-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#20BFFF" />
-      <stop offset="100%" stop-color="#39FF88" />
-    </linearGradient>
-    <filter id="neon" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="1.4" result="blur" />
+    <filter id="blue-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="1.2" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
@@ -17,20 +9,37 @@
     </filter>
   </defs>
 
-  <!-- Circular dark background + neon border -->
-  <circle cx="32" cy="32" r="30" fill="url(#bg-glow)" stroke="url(#ring-grad)" stroke-width="2.5" />
+  <!-- Round header-matched badge -->
+  <circle
+    cx="32"
+    cy="32"
+    r="29"
+    fill="#07090D"
+    stroke="#20BFFF"
+    stroke-opacity="0.75"
+    stroke-width="2.5"
+  />
 
-  <!-- Base pair rungs -->
-  <g stroke-linecap="round" stroke-width="2.6" filter="url(#neon)">
-    <line x1="22" y1="19" x2="42" y2="19" stroke="#39FF88" stroke-opacity="0.9" />
-    <line x1="25" y1="26" x2="39" y2="26" stroke="#20BFFF" stroke-opacity="0.9" />
-    <line x1="25" y1="38" x2="39" y2="38" stroke="#39FF88" stroke-opacity="0.9" />
-    <line x1="22" y1="45" x2="42" y2="45" stroke="#20BFFF" stroke-opacity="0.9" />
-  </g>
-
-  <!-- Sleek DNA double helix strands -->
-  <g fill="none" stroke-linecap="round" stroke-width="3.6" filter="url(#neon)">
-    <path d="M 21 14 C 21 24, 43 28, 43 32 C 43 36, 21 40, 21 50" stroke="#20BFFF" />
-    <path d="M 43 14 C 43 24, 21 28, 21 32 C 21 36, 43 40, 43 50" stroke="#39FF88" />
+  <!-- Exact Lucide Dna icon centered inside -->
+  <g
+    transform="translate(14, 14) scale(1.5)"
+    fill="none"
+    stroke="#20BFFF"
+    stroke-width="2.1"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    filter="url(#blue-glow)"
+  >
+    <path d="m10 16 1.5 1.5" />
+    <path d="m14 8-1.5-1.5" />
+    <path d="M15 2c-1.798 1.998-2.518 3.995-2.807 5.993" />
+    <path d="m16.5 10.5 1 1" />
+    <path d="m17 6-2.891-2.891" />
+    <path d="M2 15c6.667-6 13.333 0 20-6" />
+    <path d="m20 9 .891.891" />
+    <path d="M3.109 14.109 4 15" />
+    <path d="m6.5 12.5 1 1" />
+    <path d="m7 18 2.891 2.891" />
+    <path d="M9 22c1.798-1.998 2.518-3.995 2.807-5.993" />
   </g>
 </svg>
