@@ -78,34 +78,6 @@ export function generateTextReport(result: FullAnalysisResult): string {
   return lines.join('\n');
 }
 
-export function generateCsvReport(result: FullAnalysisResult): string {
-  const header = [
-    'Record_ID',
-    'Alignment_Position',
-    'Pos_Seq_A',
-    'Pos_Seq_B',
-    'Original_Base_A',
-    'Compared_Base_B',
-    'Category',
-    'Notation',
-  ].join(',');
-
-  const rows = result.mutations.records.map((r) =>
-    [
-      r.id,
-      r.alignmentPosition,
-      r.posA ?? '',
-      r.posB ?? '',
-      r.originalBase,
-      r.comparedBase,
-      `"${r.category}"`,
-      `"${r.notation}"`,
-    ].join(',')
-  );
-
-  return [header, ...rows].join('\n');
-}
-
 export function triggerDownload(filename: string, content: string, mimeType: string): void {
   const blob = new Blob([content], { type: mimeType });
   const url = URL.createObjectURL(blob);

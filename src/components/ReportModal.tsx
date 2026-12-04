@@ -1,10 +1,9 @@
-import { Download, FileSpreadsheet, ShieldCheck, X } from 'lucide-react';
+import { Download, ShieldCheck, X } from 'lucide-react';
 import React, { useEffect, useRef } from 'react';
 import type { FullAnalysisResult } from '../types';
 import {
   formatMs,
   formatPct,
-  generateCsvReport,
   generateTextReport,
   triggerDownload,
 } from '../utils/formatting';
@@ -47,14 +46,6 @@ export const ReportModal: React.FC<ReportModalProps> = ({ isOpen, analysis, onCl
       `${id}-scientific-report.txt`,
       generateTextReport(analysis),
       'text/plain;charset=utf-8'
-    );
-  };
-
-  const handleDownloadCsv = () => {
-    triggerDownload(
-      `${id}-mutations.csv`,
-      generateCsvReport(analysis),
-      'text/csv;charset=utf-8'
     );
   };
 
@@ -248,25 +239,17 @@ export const ReportModal: React.FC<ReportModalProps> = ({ isOpen, analysis, onCl
             <button
               type="button"
               onClick={handleDownloadTxt}
-              className="flex items-center gap-1.5 px-4 py-2 text-xs font-mono-tech font-bold border border-[#20BFFF] bg-[#20BFFF]/15 text-[#20BFFF] hover:bg-[#20BFFF]/25 cursor-pointer"
+              className="flex items-center gap-1.5 px-4 py-2 text-xs font-sans font-bold border border-[#20BFFF] bg-[#20BFFF]/15 text-[#20BFFF] hover:bg-[#20BFFF]/25 cursor-pointer"
             >
               <Download className="w-3.5 h-3.5" aria-hidden="true" />
               <span>DOWNLOAD TXT REPORT</span>
-            </button>
-            <button
-              type="button"
-              onClick={handleDownloadCsv}
-              className="flex items-center gap-1.5 px-4 py-2 text-xs font-mono-tech font-bold border border-[#39FF88] bg-[#39FF88]/15 text-[#39FF88] hover:bg-[#39FF88]/25 cursor-pointer"
-            >
-              <FileSpreadsheet className="w-3.5 h-3.5" aria-hidden="true" />
-              <span>DOWNLOAD CSV DIFFERENCES</span>
             </button>
           </div>
 
           <button
             type="button"
             onClick={onClose}
-            className="px-4 py-2 text-xs font-mono-tech border border-white/20 bg-[#07090D] text-slate-300 hover:text-white cursor-pointer"
+            className="px-4 py-2 text-xs font-sans font-semibold border border-white/20 bg-[#07090D] text-slate-300 hover:text-white cursor-pointer"
           >
             CLOSE
           </button>
