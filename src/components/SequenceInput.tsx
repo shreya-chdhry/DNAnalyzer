@@ -83,7 +83,7 @@ export const SequenceInput: React.FC<SequenceInputProps> = ({
               Dynamic Programming Based Sequence Comparison &amp; Mutation Analysis
             </p>
             <p className="font-sans text-xs sm:text-sm font-medium text-[#20BFFF]/90">
-              Made by Shreya Chaudhary, Khushi Jain and Aryan Maurya
+              Made by: Shreya Chaudhary, Khushi Jain and Aryan Maurya
             </p>
           </div>
         </div>
