@@ -1,6 +1,6 @@
 # DNAnalyzer — DNA Sequence Alignment & Mutation Analysis System
 
-Made by: Shreya Chaudhary, Khushi Jain and Aryan Maurya
+Made by: Shreya Chaudhary (09414802724), Khushi Jain (06914813124) and Aryan Maurya (12714802724)
 
 An interactive, client-side bioinformatics and Design and Analysis of Algorithms (DAA) workbench built with React, TypeScript, Vite, and Tailwind CSS. It compares DNA sequences using exact Dynamic Programming algorithms, visualizes step-by-step DP matrix computation, and summarizes alignment and mutation metrics.
 
