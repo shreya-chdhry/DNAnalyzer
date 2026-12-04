@@ -56,7 +56,7 @@ export const SequenceInput: React.FC<SequenceInputProps> = ({
   };
 
   return (
-    <section id="section-input" className="scroll-mt-20 pt-10 pb-16 space-y-8">
+    <section id="section-input" className="scroll-mt-20 pt-10 pb-32 space-y-8">
       {/* Hero Header */}
       <div className="space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-4">

@@ -119,7 +119,7 @@ export const DPVisualizer: React.FC<DPVisualizerProps> = ({
   const formatStepNumber = (idx: number) => String(idx + 1).padStart(2, '0');
 
   return (
-    <section id="section-visualizer" className="scroll-mt-20 pt-16 pb-20 space-y-6 border-t border-white/15">
+    <section id="section-visualizer" className="scroll-mt-20 pt-28 pb-36 space-y-6 border-t border-white/15">
       {/* Section Heading */}
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div className="space-y-1.5">
