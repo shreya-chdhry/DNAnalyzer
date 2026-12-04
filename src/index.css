@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg-void: #050607;
+  --bg-panel: #090B10;
+  --bg-surface: #0D1117;
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-active: rgba(49, 184, 255, 0.45);
+  --neon-green: #39FF88;
+  --neon-pink: #FF3D9A;
+  --electric-blue: #31B8FF;
+  --neon-red: #FF4D5A;
+  --neon-purple: #A970FF;
+  --scrollbar-thumb: #243044;
+  --scrollbar-track: #090B10;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  accent-color: #31B8FF;
+}
+
+@supports not (scrollbar-color: auto) {
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border: 2px solid var(--scrollbar-track);
+  }
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--bg-void);
+  color: #E6EDF3;
+  margin: 0;
+}
+
+.font-display {
+  font-family: 'Orbitron', 'Space Mono', monospace;
+  letter-spacing: 0.04em;
+}
+
+.font-mono-tech {
+  font-family: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Futuristic laboratory background grid + subtle ambient radial glow */
+.lab-grid-bg {
+  background-color: #050607;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(49, 184, 255, 0.07) 0%, transparent 42%),
+    radial-gradient(circle at 82% 88%, rgba(57, 255, 136, 0.05) 0%, transparent 45%),
+    linear-gradient(to right, rgba(49, 184, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(49, 184, 255, 0.035) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+}
+
+/* Crisp angular scientific panel */
+.sci-panel {
+  background-color: #090B10;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+.sci-panel-elevated {
+  background-color: #0D1117;
+  border: 1px solid rgba(49, 184, 255, 0.22);
+  box-shadow: 0 0 24px rgba(49, 184, 255, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.neon-glow-green {
+  box-shadow: 0 0 14px rgba(57, 255, 136, 0.16);
+}
+
+.neon-glow-blue {
+  box-shadow: 0 0 14px rgba(49, 184, 255, 0.18);
+}
+
+.neon-glow-pink {
+  box-shadow: 0 0 14px rgba(255, 61, 154, 0.16);
+}
+
+/* Accessible visually-hidden utility */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
